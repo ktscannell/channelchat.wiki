@@ -6,3 +6,4 @@ Welcome to the channelchat wiki!
 + [Schema](schema)
 + [Sample state](sample-state)
 + [Backend routes](backend-routes)
++ [Frontend routes](frontend-routes)
