@@ -75,7 +75,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["Incorrect username/password combination"],
     messageForm: ["Message body cannot be blank"],
     channelForm: ["Channel title cannot be blank"],
     directChatForm: ["Please choose at least one person to message"]

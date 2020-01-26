@@ -12,17 +12,19 @@ channelchat, a Slack clone, is an application that allows users that work togeth
   + Users can post messages to channels
   + Users can see all the messages in each channel
 
-### 3. Group Direct Messages, Live Chat
+### 3. Group Direct Messages
   + Users can direct message other users
   + Users can direct message groups of other users
-  + These messages are sent and displayed live, in real time
 
-### 4. Are these features required for mvp?
+### 4. Live Chat
+  + Messages in channels and direct messages are received and displayed in real time
+
+### 5. Are these features required for mvp?
   + Users can edit and destroy messages
   + Users can leave channels
   + Live chat will be implemented for channels as well as DMs
 
-### 5. Bonus features if I have time
+### 6. Bonus features if I have time
   + Users can search for messages in channels and/or DMs
   + Users get notifications for new DMs and/or channel messages
 
