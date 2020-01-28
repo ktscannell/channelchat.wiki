@@ -18,13 +18,15 @@ The following routes are defined in `App`, and can only be accessed when nobody 
 
 The following components are only rendered in `App` if there is a current user logged in
 
-+ `/client`
-  + `Client`
-+ `/directChats/new`
++ `/channels/:channelId`
+  + `Channel`
+    + `Sidebar`
+    + `MessageList`
+    + `MessageForm`
++ `/direct`
   + `DirectChatForm`
 
-The following components are rendered in `Client`
++ Note: viewing a direct chat room is functionally the same as viewing a channel. 
+Direct chat rooms are stored as channels with null titles.
 
-+ `Sidebar`
-+ `MessageList`
-+ `MessageForm`
+The following components are rendered in `Channel`

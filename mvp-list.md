@@ -11,11 +11,13 @@ channelchat, a Slack clone, is an application that allows users to communicate i
   + Users can post messages to channels
   + Users can see all the messages in each channel
 
-### 3. Group Direct Messages
+### 3. Direct Messages
   + Users can direct message other users
+
+### 4. Group DMs
   + Users can direct message groups of other users
 
-### 4. Live Chat
+### 5. Live Chat
   + Messages are received and displayed in real time
 
 ### 6. Bonus features if I have time
