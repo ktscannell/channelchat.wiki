@@ -1,6 +1,6 @@
 # MVP List
 
-channelchat, a Slack clone, is an application that allows users that work together to communicate by posting messages in channels, or by live chatting with other users directly.
+channelchat, a Slack clone, is an application that allows users to communicate in real time by posting messages in channels or direct messaging other users.
 
 ### 1. New account creation. login, and guest/demo login
   + Users can sign up, sign in, and log out
@@ -8,7 +8,6 @@ channelchat, a Slack clone, is an application that allows users that work togeth
   + Users can't use features of the site without logging in
 
 ### 2. Channels
-  + Users can create and join channels
   + Users can post messages to channels
   + Users can see all the messages in each channel
 
@@ -17,14 +16,13 @@ channelchat, a Slack clone, is an application that allows users that work togeth
   + Users can direct message groups of other users
 
 ### 4. Live Chat
-  + Messages in channels and direct messages are received and displayed in real time
-
-### 5. Are these features required for mvp?
-  + Users can edit and destroy messages
-  + Users can leave channels
-  + Live chat will be implemented for channels as well as DMs
+  + Messages are received and displayed in real time
 
 ### 6. Bonus features if I have time
+  + Greeting is hidden when logging in or signing up
+  + Users can create / join / leave channels ( currently all users are in all channels )
+  + Users can edit messages
+  + Users can delete direct chat rooms
   + Users can search for messages in channels and/or DMs
   + Users get notifications for new DMs and/or channel messages
 

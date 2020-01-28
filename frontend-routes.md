@@ -2,6 +2,9 @@
 Our components are organized as follows:
 + `Root`
   + `App`
+    + `Header`
+      + `Masthead`
+      + `Greeting`
     + (main component goes here)
 
 The following routes are defined in `App`, and can only be accessed when nobody is logged in
@@ -15,19 +18,13 @@ The following routes are defined in `App`, and can only be accessed when nobody 
 
 The following components are only rendered in `App` if there is a current user logged in
 
-+ `NavBar`
-+ `SideBar`
-+ (sub component goes here)
-+ `MessageForm`
-
-The following routes, defined in `App`, will render components below `NavBar`, beside `SideBar`, and above `MessageForm`
-
-+ `/channels/:channelId`
-  + `ChannelShow`
-+ `/directChats/:directChatId`
-  + `DirectChatShow`
-
-The following route, defined in `App`, will render a component by itself
-
++ `/client`
+  + `Client`
 + `/directChats/new`
   + `DirectChatForm`
+
+The following components are rendered in `Client`
+
++ `Sidebar`
++ `MessageList`
++ `MessageForm`
