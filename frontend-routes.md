@@ -18,11 +18,11 @@ The following routes are defined in `App`, and can only be accessed when nobody 
 
 The following components are only rendered in `App` if there is a current user logged in
 
-+ `/channels/:channelId`
-  + `Channel`
-    + `Sidebar`
-    + `MessageList`
-    + `MessageForm`
++ `/channels/`
+   + `Sidebar`
+   + `/channels/:channelId`
+	 	 + `ChannelShow`
+   + `MessageForm`
 + `/direct`
   + `DirectChatForm`
 
