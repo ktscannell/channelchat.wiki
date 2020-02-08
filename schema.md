@@ -14,15 +14,16 @@
 + index on `session_token, unique: true`
 
 ## `channels`
-| column name  | data type | details               |
-|:-------------|:---------:|:----------------------|
-| `id`         | integer   | not null, primary key |
-| `title`      | string    | indexed, unique       |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
+| column name   | data type | details               |
+|:--------------|:---------:|:----------------------|
+| `id`          | integer   | not null, primary key |
+| `title`       | string    | indexed, unique       |
+| `description` | string    | not null              |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
 
 + index on `title, unique: true`
-Note: if title is null, this indicates that this channel is a direct chat           |
+Note: if title is null, this indicates that this channel is a direct chat
 
 ## `messages`
 | column name  | data type | details                        |

@@ -1,8 +1,10 @@
 # MVP List
 
-channelchat, a Slack clone, is an application that allows users to communicate in real time by posting messages in channels or direct messaging other users.
+ChannelChat, a Slack clone, is an application that allows users to communicate in real time by posting messages in channels or direct messaging other users.
 
-### 1. New account creation. login, and guest/demo login
+### Live Site: https://channel-chat-heroku.herokuapp.com/
+
+### 1. New account creation, login, and guest/demo login
   + Users can sign up, sign in, and log out
   + Users can use a demo login to test the site
   + Users can't use features of the site without logging in

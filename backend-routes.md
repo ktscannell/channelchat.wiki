@@ -17,10 +17,9 @@
 ### `channels`
 + `GET /api/channels` - returns a list of all channels
 + `GET /api/channels/:id` - returns the channel title as well as all of the messages and users in the channel
-+ `POST /api/direct_chats` - create new direct chat (or channel if implemented later)
++ `POST /api/channels` - create new direct chat (or channel if implemented later)
 
 ### `messages`
-+ `POST /api/channels/:channel_id/messages` - create new message in channel
-+ `POST /api/direct_chats/:direct_chat_id/messages` - create new direct message
++ `POST /api/messages` - create new message in channel or direct chat
 
-Note: Messages doesn't include a get route because all messages are viewed in channels.
+Note: Messages doesn't include a get or index route because all messages are viewed in channel show route.

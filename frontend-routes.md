@@ -29,4 +29,4 @@ The following components are only rendered in `App` if there is a current user l
 + Note: viewing a direct chat room is functionally the same as viewing a channel. 
 Direct chat rooms are stored as channels with null titles.
 
-The following components are rendered in `Channel`
+
